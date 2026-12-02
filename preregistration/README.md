@@ -11,6 +11,7 @@ commit, so `git log -p -- preregistration/<file>` shows every version with its d
 | `2026-10-12_revision-R1-R5.md` | `2fa87b7` (2026-10-12) | `a9b02fb` (R3 method), `edeac43` (R4c design and prediction) |
 | `2026-10-14_C8-extra-checks.md` | `263d4e9` (2026-10-14) | `79512b2`, `0b2470f` (X3 protocol) |
 | `2026-10-17_C10-kaduk-external-set.md` | `d33d600` (2026-10-17) | |
+| `2026-12-01_J1-open-model-and-external-baseline.md` | `699cb1f` (2026-12-01) | |
 
 Pointers to unpublished files in the R1-R5 file are replaced with `[…]`; nothing else is changed.
 
