@@ -1,0 +1,26 @@
+{
+ "n_entries": 108902,
+ "n_groups": 57929,
+ "n_nokey": 0,
+ "seed": 0,
+ "counts": {
+  "train": 87121,
+  "val": 10891,
+  "test": 10890
+ },
+ "n_families": 14728,
+ "n_family_structures": 59307,
+ "family_rule": "clean corr >= 0.99 or reduced cell within 6 % vol / 5 % lengths",
+ "answer_entries_by_split": {
+  "train": 744,
+  "val": 24,
+  "test": 30,
+  "not_in_library": 0
+ },
+ "patterns_with_a_same_form_answer_in": {
+  "train": 159,
+  "val": 22,
+  "test": 10,
+  "none": 5
+ }
+}
