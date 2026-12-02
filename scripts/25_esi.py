@@ -432,7 +432,7 @@ def main() -> int:
           "validation top-1 (0.914). Training patterns simulated on the fly with zero offset, isotropic strain, Caglioti and "
           "Scherrer broadening, March–Dollase texture, Chebyshev and amorphous background and Poisson noise; no Kα2.", "",
           # runs/xrdclip_realism/history.json: best val_top1 0.9105 at epoch index 54 (10-13, box A)
-          "Realism retrain (Section 3.4 of the article; design and prediction fixed in repository commit 3b77818): the same "
+          "Realism retrain (Section 3.4 of the article; design and prediction fixed in repository commit edeac43): the same "
           "split, architecture, hyperparameters, 60 epochs, hard-negative batches and checkpoint rule, one seed, with Kα2, an "
           "overall Debye–Waller factor, per-reflection log-normal intensity jitter, 2θ range cuts and the measured patterns' "
           "background subtraction added to the training simulation; best in-batch validation top-1 0.911. Neither checkpoint "
