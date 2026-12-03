@@ -1,0 +1,25 @@
+{
+ "ckpt": "runs/cod_sym_s0/best.pt",
+ "emb_dir": "cache/real_bench_cod_cod_sym_s0",
+ "refs": "refcodes/cod/cod_val.txt",
+ "n_queries": 10891,
+ "n_library": 108902,
+ "batch": 512,
+ "val_seed": 12345,
+ "clean": {
+  "inbatch_top1": 0.8220796130952381,
+  "inbatch_top5": 0.9669828869047619,
+  "inbatch_n_batches": 21,
+  "full_top1": 0.1795060141401157,
+  "full_top10": 0.5599118538242586,
+  "full_median_rank": 8.0
+ },
+ "degraded": {
+  "inbatch_top1": 0.7055431547619048,
+  "inbatch_top5": 0.9043898809523809,
+  "inbatch_n_batches": 21,
+  "full_top1": 0.125149205766229,
+  "full_top10": 0.4095124414654302,
+  "full_median_rank": 19.0
+ }
+}

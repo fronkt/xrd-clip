@@ -114,3 +114,6 @@ paper/*.synctex.gz
 !results/wavelength_fit.json
 !results/zzzuwk_texture.json
 !results/label_sensitivity.json
+# J1 (JCIM, 2026-12-01 preregistration): aggregate results + per-query ranks of COD ids / opXRD patterns only
+!/results/j1/
+!/results/j1/*.ranks.npz
