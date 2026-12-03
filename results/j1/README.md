@@ -1,4 +1,5 @@
-# J1 results (preregistration/2026-12-01_J1-open-model-and-external-baseline.md, 699cb1f)
+# J1 results (preregistration/2026-12-01_J1-open-model-and-external-baseline.md, 699cb1f; restricted Zenodo timestamp
+10.5281/zenodo.24781988, deposited 2026-12-03 after J1a and before J1b)
 
 ## J1a. COD-only model `cod_sym_s0`
 
