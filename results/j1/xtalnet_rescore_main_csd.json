@@ -1,0 +1,265 @@
+{
+ "meta": {
+  "model": "XtalNet CPCP (Lai et al. 2025), released checkpoint",
+  "ckpt": "hmof_400_cpcp.ckpt",
+  "stick_dirs": [
+   "cache/sticks",
+   "cache/sticks_extra"
+  ],
+  "n_library": 309080,
+  "n_queries": 188,
+  "excluded": {
+   "pattern_49.json": "not identified by packing similarity",
+   "pattern_53.json": "not identified by packing similarity",
+   "pattern_466.json": "not identified by packing similarity",
+   "pattern_551.json": "not identified by packing similarity",
+   "pattern_663.json": "not identified by packing similarity",
+   "pattern_943.json": "not identified by packing similarity",
+   "pattern_979.json": "not identified by packing similarity",
+   "pattern_706.json": "covers 0.0 deg of the 5-50 deg grid (axis [0.0124, 0.8322])"
+  },
+  "base": "cache/real_bench\\rescore_main\\ranks.npz",
+  "ranks": "cache/xtalnet_hmof400\\ranks_xtalnet_hmof400.npz",
+  "cells": {
+   "median_atoms": 152.0,
+   "over_100": 237677,
+   "over_400": 10163,
+   "max": 2208,
+   "conventional_fallbacks": 0
+  },
+  "query_peaks_bkg": {
+   "median": 15.0,
+   "min": 5
+  }
+ },
+ "per_pattern": {
+  "std|model_bkg": {
+   "n": 188,
+   "median_rank": 29595.0,
+   "mrr": 0.0010008640559907964,
+   "top1": 0.0,
+   "top1_ci": [
+    0.0,
+    0.0
+   ],
+   "top10": 0.0,
+   "top10_ci": [
+    0.0,
+    0.0
+   ],
+   "top100": 0.015957446808510637,
+   "top100_ci": [
+    0.0,
+    0.040698332105650846
+   ]
+  },
+  "sc|model_bkg": {
+   "n": 60,
+   "median_rank": 15244.5,
+   "mrr": 0.0017649413979528804,
+   "top1": 0.0,
+   "top1_ci": [
+    0.0,
+    0.0
+   ],
+   "top10": 0.0,
+   "top10_ci": [
+    0.0,
+    0.0
+   ],
+   "top100": 0.03333333333333333,
+   "top100_ci": [
+    0.0,
+    0.08695652173913043
+   ]
+  },
+  "std|model_raw": {
+   "n": 188,
+   "median_rank": 39658.0,
+   "mrr": 0.0008386922448439875,
+   "top1": 0.0,
+   "top1_ci": [
+    0.0,
+    0.0
+   ],
+   "top10": 0.0,
+   "top10_ci": [
+    0.0,
+    0.0
+   ],
+   "top100": 0.015957446808510637,
+   "top100_ci": [
+    0.0,
+    0.033900362020733904
+   ]
+  },
+  "sc|model_raw": {
+   "n": 60,
+   "median_rank": 18865.0,
+   "mrr": 0.0004982186237318293,
+   "top1": 0.0,
+   "top1_ci": [
+    0.0,
+    0.0
+   ],
+   "top10": 0.0,
+   "top10_ci": [
+    0.0,
+    0.0
+   ],
+   "top100": 0.016666666666666666,
+   "top100_ci": [
+    0.0,
+    0.0625
+   ]
+  }
+ },
+ "macro": {
+  "std|model_bkg": {
+   "top1": {
+    "n_compounds": 121,
+    "value": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "top10": {
+    "n_compounds": 121,
+    "value": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "sc|model_bkg": {
+   "top1": {
+    "n_compounds": 29,
+    "value": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "top10": {
+    "n_compounds": 29,
+    "value": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "std|model_raw": {
+   "top1": {
+    "n_compounds": 121,
+    "value": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "top10": {
+    "n_compounds": 121,
+    "value": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "sc|model_raw": {
+   "top1": {
+    "n_compounds": 29,
+    "value": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "top10": {
+    "n_compounds": 29,
+    "value": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "paired_vs_base": {
+  "std|model_bkg": {
+   "top1": {
+    "n_compounds": 121,
+    "diff": -0.0165,
+    "ci": [
+     -0.0413,
+     0.0
+    ]
+   },
+   "top10": {
+    "n_compounds": 121,
+    "diff": -0.0455,
+    "ci": [
+     -0.0868,
+     -0.0165
+    ]
+   }
+  },
+  "sc|model_bkg": {
+   "top1": {
+    "n_compounds": 29,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "top10": {
+    "n_compounds": 29,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "std|model_raw": {
+   "top1": {
+    "n_compounds": 121,
+    "diff": -0.0165,
+    "ci": [
+     -0.0413,
+     0.0
+    ]
+   },
+   "top10": {
+    "n_compounds": 121,
+    "diff": -0.0455,
+    "ci": [
+     -0.0868,
+     -0.0165
+    ]
+   }
+  },
+  "sc|model_raw": {
+   "top1": {
+    "n_compounds": 29,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "top10": {
+    "n_compounds": 29,
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ }
+}

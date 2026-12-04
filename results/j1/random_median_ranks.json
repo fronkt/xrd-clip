@@ -1,0 +1,31 @@
+{
+ "csd": {
+  "stick_dirs": [
+   "cache/sticks",
+   "cache/sticks_extra"
+  ],
+  "n_library": 309080,
+  "std": {
+   "n_patterns": 188,
+   "random_median_rank": 75586
+  },
+  "sc": {
+   "n_patterns": 60,
+   "random_median_rank": 106448
+  }
+ },
+ "cod": {
+  "stick_dirs": [
+   "cod/sticks"
+  ],
+  "n_library": 108902,
+  "std": {
+   "n_patterns": 190,
+   "random_median_rank": 34189
+  },
+  "sc": {
+   "n_patterns": 35,
+   "random_median_rank": 46920
+  }
+ }
+}

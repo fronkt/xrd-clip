@@ -1,0 +1,23 @@
+{
+ "model": "XtalNet CPCP (Lai et al. 2025), released checkpoint",
+ "ckpt": "hmof_400_cpcp.ckpt",
+ "emb_dir": "cache/xtalnet_hmof400_cod",
+ "refs": "refcodes/cod/cod_test.txt",
+ "n_queries": 10890,
+ "n_library": 108902,
+ "batch": 512,
+ "query_peaks": {
+  "median": 30.0,
+  "min": 2
+ },
+ "clean": {
+  "inbatch_top1": 0.01488095238095238,
+  "inbatch_top5": 0.060732886904761904,
+  "inbatch_n_batches": 21,
+  "inbatch_chance_top1": 0.001953125,
+  "full_top1": 0.0,
+  "full_top10": 0.0006427915518824609,
+  "full_median_rank": 29653.5,
+  "full_chance_median_rank": 54451.5
+ }
+}
